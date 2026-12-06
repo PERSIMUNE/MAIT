@@ -3,7 +3,7 @@
 <p align="center"><img src="assets/MAITlogo-cropped.png" alt="MAIT logo" width="180" /></p>
 
 [![PyPI](https://img.shields.io/pypi/v/mait-pipeline)](https://pypi.org/project/mait-pipeline/)
-[![Package downloads per month](https://img.shields.io/pypi/dm/mait-pipeline?label=package%20downloads%2Fmonth)](https://pypistats.org/packages/mait-pipeline)
+[![Package downloads per month](https://img.shields.io/pypi/dm/mait-pipeline?label=package%20downloads)](https://pypistats.org/packages/mait-pipeline)
 [![Hugging Face Space](https://img.shields.io/badge/Hugging%20Face-MAIT-ffd21e)](https://huggingface.co/spaces/ramtinzm/MAIT)
 [![Run on Kaggle](https://img.shields.io/badge/Kaggle-Full%20notebook-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/code/remyz5/mait-full-notebook-mixed-clinical-data)
 [![Google Scholar citations: 3](https://img.shields.io/badge/Google%20Scholar%20citations-3-3986bc)](https://scholar.google.com/scholar?cites=8130668980657492766&hl=en)
